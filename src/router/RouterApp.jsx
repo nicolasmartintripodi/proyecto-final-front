@@ -10,17 +10,26 @@ const RouterApp = () => {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Login />} />
-        <Route path="/chat"
+        <Route
+          path="/chat"
           element={
             <ProtectedRoute>
               <Messages />
-            </ProtectedRoute>}
+            </ProtectedRoute>
+          }
         />
-        <Route path="/help" element={<Help />} />
+        <Route
+          path="/help"
+          element={
+            <ProtectedRoute>
+              <Help />
+            </ProtectedRoute>
+          }
+        />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>
-  )
-}
+  );
+};
 
-export { RouterApp }
+export { RouterApp };
