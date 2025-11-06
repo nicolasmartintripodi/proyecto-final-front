@@ -2,7 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
 }
 
 .app {
@@ -280,7 +280,184 @@ form .text-info {
   margin-top: 10px;
 }
 
-/* Resposive mínimo para mobile */
+.dark-theme .sidebar {
+  background-color: #2d2d2d;
+  border-right: 1px solid #444;
+}
+
+.dark-theme .sidebar .search {
+  background-color: #1e1e1e;
+  color: #fff;
+  border-bottom: 1px solid #444;
+}
+
+.dark-theme .search::placeholder {
+  color: #aaa;
+}
+
+.dark-theme .user {
+  background-color: #1e1e1e;
+  border: 1px solid #444;
+}
+
+.dark-theme .user:hover {
+  background-color: #333;
+}
+
+.dark-theme .user strong {
+  color: #fff;
+}
+
+.dark-theme .user small {
+  color: #aaa;
+}
+
+.dark-theme .chat-header {
+  background-color: #2d2d2d;
+  border-bottom: 1px solid #444;
+}
+
+.dark-theme .chat-user strong {
+  color: #fff;
+}
+
+.dark-theme .last-seen {
+  color: #aaa;
+}
+
+.dark-theme .chat-messages {
+  background-color: #1e1e1e;
+}
+
+.dark-theme .message {
+  background-color: #0d7377;
+  color: #fff;
+}
+
+.dark-theme .message .time {
+  color: #ccc;
+}
+
+.dark-theme .chat-footer {
+  border-top: 1px solid #444;
+  background-color: #2d2d2d;
+}
+
+.dark-theme .chat-footer input {
+  background-color: #1e1e1e;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+.dark-theme .chat-footer input::placeholder {
+  color: #aaa;
+}
+
+.dark-theme .popup {
+  background-color: #2d2d2d;
+  color: #fff;
+}
+
+.dark-theme .popup h2,
+.dark-theme .popup h3 {
+  color: #fff;
+}
+
+.dark-theme .popup select {
+  background-color: #1e1e1e;
+  color: #fff;
+  border: 1px solid #444;
+  padding: 5px;
+}
+
+.dark-theme .user-not-found p {
+  color: #fff;
+}
+
+.help-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.help-page h1 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.help-page h2 {
+  font-size: 24px;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  color: #444;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.help-page h3 {
+  font-size: 18px;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.help-page section {
+  margin-bottom: 40px;
+}
+
+.help-page p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: #666;
+}
+
+.help-page ul {
+  margin-bottom: 20px;
+  padding-left: 25px;
+}
+
+.help-page li {
+  line-height: 1.8;
+  margin-bottom: 8px;
+  color: #666;
+}
+
+.help-page a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.help-page a:hover {
+  text-decoration: underline;
+}
+
+.dark-theme .help-page h1 {
+  color: #fff;
+}
+
+.dark-theme .help-page h2 {
+  color: #fff;
+  border-bottom-color: #555;
+}
+
+.dark-theme .help-page h3 {
+  color: #ddd;
+}
+
+.dark-theme .help-page p {
+  color: #ccc;
+}
+
+.dark-theme .help-page li {
+  color: #ccc;
+}
+
+.dark-theme .help-page a {
+  color: #66b3ff;
+}
+
 @media (max-width: 480px) {
   .sidebar {
     display: none;
@@ -292,5 +469,17 @@ form .text-info {
 
   .popup {
     width: 80%;
+  }
+
+  .help-page {
+    padding: 20px 15px;
+  }
+
+  .help-page h1 {
+    font-size: 24px;
+  }
+
+  .help-page h2 {
+    font-size: 20px;
   }
 }
